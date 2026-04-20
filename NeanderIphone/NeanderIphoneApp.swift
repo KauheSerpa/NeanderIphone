@@ -1296,3 +1296,5 @@ struct MobileHelpGuideView: View {
 #Preview {
     NeanderMobileOptimizedView()
 }
+
+//Kauhe Serpa
